@@ -2,7 +2,7 @@
 
 How much does a tagger gain from a word’s shape when it has never seen the word before? On the Brown news test split, a bigram HMM with spelling-based word classes cut unseen-word tagging errors from **75.04% to 37.43%**. Known-word errors rose, leaving an overall improvement of just **0.30 percentage points**.
 
-[Read the POS tagging study](pos-tagging/README.md) · [Inspect the tagger](pos-tagging/ex3.py)
+[Read the POS tagging study](pos-tagging/) · [Inspect the tagger](pos-tagging/ex3.py)
 
 | Related coursework | What to explore |
 | --- | --- |
